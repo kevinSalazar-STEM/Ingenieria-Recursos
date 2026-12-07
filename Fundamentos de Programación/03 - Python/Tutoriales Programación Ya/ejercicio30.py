@@ -2,16 +2,16 @@
 # y nos muestre posteriormente la suma de los valores ingresados y su promedio.
 
 contador = 1
-suma = 0
+acumulador = 0
 
 while contador <= 10:
     valor = int(input("Ingrese un valor: "))
-    suma = suma + valor
+    acumulador = acumulador + valor
     contador = contador + 1
 
-promedio = suma / 10
+promedio = acumulador / 10
 
 print("La suma es:")
-print(suma)
+print(acumulador)
 print("El promedio es:")
 print(promedio)
