@@ -4,8 +4,8 @@ Esta área reúne materiales para aprender lógica, algoritmos y programación d
 
 ## Rutas disponibles
 
-1. [PSeInt y pseudocódigo](./01%20-%20PSeInt%20y%20pseudoc%C3%B3digo/) - primeros pasos en lógica y algoritmos.
-2. [Diagramas de flujo con Flowgorithm](./02%20-%20Diagramas%20de%20flujo%20(Flowgorithm)/) - representación visual y ejecución de algoritmos.
+1. [Diagramas de flujo con Flowgorithm](./01%20-%20Diagramas%20de%20flujo%20(Flowgorithm)/) - representación visual y ejecución de algoritmos.
+2. [PSeInt y pseudocódigo](./02%20-%20PSeInt%20y%20pseudoc%C3%B3digo/) - primeros pasos en lógica y algoritmos.
 3. [Python](./03%20-%20Python/) - fundamentos de un lenguaje de programación.
 
 ## ¿En qué orden estudiar?
