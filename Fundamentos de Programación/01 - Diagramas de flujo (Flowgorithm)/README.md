@@ -48,7 +48,7 @@ Material de ejercicios y documentación atribuido a esta fuente. Revisa los arch
 5. Construye ciclos.
 6. Resuelve problemas que combinen varios elementos.
 
-Puedes complementar esta sección con los ejercicios de [PSeInt](../01%20-%20PSeInt%20y%20pseudoc%C3%B3digo/) y luego continuar con [Python](../03%20-%20Python/).
+Puedes complementar esta sección con los ejercicios de [PSeInt](../02%20-%20PSeInt%20y%20pseudoc%C3%B3digo/) y luego continuar con [Python](../03%20-%20Python/).
 
 ## 📂 Organización
 
