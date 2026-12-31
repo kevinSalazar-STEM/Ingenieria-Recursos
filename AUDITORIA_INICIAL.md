@@ -1,7 +1,9 @@
 # Auditoría inicial y registro de correcciones
 
-**Última actualización:** 11 de noviembre de 2026  
-**Estado:** correcciones iniciales integradas en `main`.
+**Fecha de la auditoría inicial:** 11 de noviembre de 2026  
+**Estado:** registro histórico de la revisión inicial.  
+
+> **Nota de vigencia:** los conteos, rutas y observaciones de este documento corresponden a la estructura existente durante la auditoría de noviembre de 2026. No representan un inventario actualizado del repositorio. Las rutas de los ejemplos se documentaron según la organización de aquella revisión.
 
 ## Resumen del inventario
 
@@ -9,7 +11,7 @@ En la revisión inicial se localizaron 41 archivos Python, 34 archivos PSeInt (`
 
 ## Correcciones Python integradas
 
-Se corrigieron diez archivos Python y los cambios se incorporaron a la rama principal mediante el Pull Request [#2](https://github.com/kevinSalazarDev/Programacion/pull/2):
+Durante la revisión inicial se corrigieron diez archivos Python y los cambios se incorporaron a la rama principal del repositorio:
 
 | Archivo | Corrección |
 |---|---|
@@ -55,4 +57,4 @@ Estas pruebas puntuales **no equivalen a una suite exhaustiva ni demuestran que 
 
 ## Alcance y conservación
 
-La reorganización documental y las correcciones iniciales de Python se integraron en `main` mediante los Pull Requests #1 y #2. No se borraron ejercicios durante esas tareas. Los archivos PSeInt, Flowgorithm y DFD no se modificaron en la etapa de correcciones Python.
+La reorganización documental y las correcciones iniciales de Python se incorporaron a la rama principal durante las primeras etapas del proyecto. No se borraron ejercicios durante esas tareas. Los archivos PSeInt, Flowgorithm y DFD no se modificaron en la etapa de correcciones Python.
