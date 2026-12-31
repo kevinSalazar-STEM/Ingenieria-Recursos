@@ -19,7 +19,7 @@ El proyecto comienza con materiales de Fundamentos de Programación y está dise
 Dentro de Fundamentos de Programación encontrarás estas rutas:
 
 - [PSeInt y pseudocódigo](./Fundamentos%20de%20Programaci%C3%B3n/02%20-%20PSeInt%20y%20pseudoc%C3%B3digo/): lógica, algoritmos y ejercicios.
-- [Diagramas de flujo con Flowgorithm](./Fundamentos%20de%20Programaci%C3%B3n/01%20-%20Diagramas%20de%20flujo%20(Flowgorithm)/): representación visual de algoritmos.
+- [Diagramas de flujo con Flowgorithm](./Fundamentos%20de%20Programaci%C3%B3n/01%20-%20Diagramas%20de%20flujo%20%28Flowgorithm%29/): representación visual de algoritmos.
 - [Python](./Fundamentos%20de%20Programaci%C3%B3n/03%20-%20Python/): fundamentos, ejemplos y práctica.
 
 ### Áreas que podrán incorporarse
