@@ -1,88 +1,82 @@
-# Biblioteca abierta de programación e ingeniería
+# Biblioteca abierta de recursos educativos
 
-[![Comprobación de sintaxis Python](https://github.com/kevinSalazarDev/Programacion/actions/workflows/python-syntax.yml/badge.svg?branch=main)](https://github.com/kevinSalazarDev/Programacion/actions/workflows/python-syntax.yml)
+[![Comprobación de sintaxis Python](https://github.com/kevinSalazar-STEM/Ingenieria-Recursos/actions/workflows/python-syntax.yml/badge.svg?branch=main)](https://github.com/kevinSalazar-STEM/Ingenieria-Recursos/actions/workflows/python-syntax.yml)
 
-Recursos, cursos, documentación y ejercicios gratuitos para aprender desde cero, practicar y avanzar con una ruta de estudio clara.
+Biblioteca digital, pública y gratuita para reunir, organizar y compartir **recursos educativos de distintas asignaturas y áreas de conocimiento**. Está pensada para estudiantes y personas autodidactas que quieran aprender, practicar y construir sus propias rutas de estudio.
 
-Este repositorio busca ayudar a estudiantes y personas autodidactas a encontrar **qué estudiar, en qué orden y dónde practicar**. Nace de la experiencia de estudiar Ingeniería en Tecnologías de la Información y está abierto a cualquier persona, institución o país.
+El proyecto comienza con materiales de Fundamentos de Programación y está diseñado para ampliarse progresivamente con otras materias que se incorporen en el futuro. No está limitado a programación ni representa una colección completa de todas las áreas mencionadas.
 
 > Proyecto educativo personal e independiente. No representa oficialmente a la Universidad Estatal Amazónica (UEA).
 
-## Comienza aquí
+## Explora la biblioteca
 
-Si estás aprendiendo a programar, empieza por la guía de [Fundamentos de Programación](./Fundamentos%20de%20Programaci%C3%B3n/README.md).
+### Área disponible actualmente
 
-| Área | Contenido | Guía |
+| Área | Material disponible | Acceso |
 |---|---|---|
-| PSeInt y pseudocódigo | Lógica, algoritmos y ejercicios secuenciales | [Abrir materiales](./Fundamentos%20de%20Programaci%C3%B3n/01%20-%20PSeInt%20y%20pseudoc%C3%B3digo/) |
-| Diagramas de flujo | Representación visual de algoritmos con Flowgorithm | [Abrir materiales](./Fundamentos%20de%20Programaci%C3%B3n/02%20-%20Diagramas%20de%20flujo%20(Flowgorithm)/) |
-| Python | Cursos, ejemplos y ejercicios prácticos | [Abrir materiales](./Fundamentos%20de%20Programaci%C3%B3n/03%20-%20Python/) |
+| Fundamentos de Programación | PSeInt y pseudocódigo, diagramas de flujo con Flowgorithm, Python, cursos, ejemplos y ejercicios | [Abrir el área](./Fundamentos%20de%20Programaci%C3%B3n/README.md) |
 
-## Ruta de aprendizaje sugerida
+Dentro de Fundamentos de Programación encontrarás estas rutas:
 
-1. **Pensamiento computacional:** identifica entradas, procesos, decisiones y resultados.
-2. **Pseudocódigo:** escribe soluciones sin depender de la sintaxis de un lenguaje.
-3. **Diagramas de flujo:** visualiza secuencias, condiciones y ciclos.
-4. **Python:** implementa algoritmos en un lenguaje de programación real.
-5. **Práctica deliberada:** resuelve problemas sin mirar la solución y prueba casos límite.
-6. **Proyectos pequeños:** combina los conceptos para construir programas útiles.
+- [PSeInt y pseudocódigo](./Fundamentos%20de%20Programaci%C3%B3n/02%20-%20PSeInt%20y%20pseudoc%C3%B3digo/): lógica, algoritmos y ejercicios.
+- [Diagramas de flujo con Flowgorithm](./Fundamentos%20de%20Programaci%C3%B3n/01%20-%20Diagramas%20de%20flujo%20(Flowgorithm)/): representación visual de algoritmos.
+- [Python](./Fundamentos%20de%20Programaci%C3%B3n/03%20-%20Python/): fundamentos, ejemplos y práctica.
 
-No es obligatorio dominar una herramienta por completo antes de pasar a la siguiente. Lo importante es comprender la lógica y poder explicar tus decisiones.
+### Áreas que podrán incorporarse
 
-## Cómo aprovechar la biblioteca
-
-- Lee el README de cada sección antes de comenzar.
-- Escoge un curso principal y utiliza otros materiales como apoyo.
-- Consulta las fuentes originales para seguir las explicaciones completas.
-- Escribe y ejecuta los ejemplos por tu cuenta.
-- Prueba entradas normales, valores límite y casos inesperados.
-- No confundas que un programa se ejecute con que su lógica sea correcta.
-
-## Calidad y estado de revisión
-
-- Los archivos Python tienen una comprobación automática de **sintaxis** mediante GitHub Actions cuando se modifican.
-- La comprobación de sintaxis no ejecuta los programas ni demuestra que sus resultados sean correctos.
-- Los archivos PSeInt, Flowgorithm y DFD requieren validación en sus aplicaciones correspondientes.
-- Los materiales se revisan progresivamente; no se afirma que toda la colección esté completamente auditada.
-
-Puedes consultar el [informe de auditoría inicial](./AUDITORIA_INICIAL.md) para conocer los hallazgos y las correcciones registradas.
-
-## Principios del proyecto
-
-- **Accesibilidad:** priorizar materiales gratuitos y de acceso legal.
-- **Claridad:** explicar el propósito, el nivel y los requisitos de cada recurso.
-- **Progresión:** ordenar los temas desde los fundamentos hacia los más complejos.
-- **Práctica:** acompañar la teoría con ejercicios y proyectos.
-- **Atribución:** reconocer a los autores y enlazar las fuentes originales.
-- **Transparencia:** distinguir entre archivos revisados, probados y pendientes de validar.
-- **Mejora continua:** corregir errores sin eliminar material útil de forma precipitada.
-
-## Próximas áreas
-
-La biblioteca crecerá de forma gradual, conforme se preparen guías y materiales de calidad. Algunas áreas futuras posibles son:
+La estructura está pensada para crecer con nuevas materias, según se preparen y documenten sus recursos. Entre las áreas posibles están:
 
 - Matemáticas y matemática discreta.
 - Física.
-- Fundamentos de tecnologías de la información.
+- Tecnologías de la Información.
 - Sistemas operativos y Linux.
-- Redes.
+- Redes y conectividad.
 - Bases de datos.
 - Ingeniería de software.
 - Ciberseguridad.
+- Otras asignaturas o campos de estudio que se incorporen al proyecto.
 
-Estas áreas son una dirección futura; no significa que ya estén desarrolladas en el repositorio.
+**Importante:** estas son líneas de crecimiento posibles; no significa que ya exista contenido desarrollado para cada una.
 
-## Contribuir
+## Cómo utilizar los materiales
 
-Las correcciones, sugerencias y nuevos recursos son bienvenidos.
+1. Entra en el área que te interesa y lee su archivo README.
+2. Revisa el nivel, los requisitos y la fuente de cada recurso.
+3. Organiza tu estudio en objetivos pequeños y alcanzables.
+4. Practica por tu cuenta antes de consultar una solución.
+5. Comprueba los resultados y contrasta la información con las fuentes originales.
+6. Si encuentras un error o una mejora, consulta la guía para [contribuir](./CONTRIBUTING.md).
 
-- Lee la guía [Cómo contribuir](./CONTRIBUTING.md).
-- Propón un recurso con su autor, enlace original, idioma, nivel y requisitos.
-- Reporta errores indicando la ruta del archivo y cómo reproducirlos.
-- Respeta la autoría y las condiciones de uso de los materiales externos.
+Los materiales pueden tener distintos formatos, autores, niveles y condiciones de uso. La presencia de un recurso en esta biblioteca no significa que haya sido creado por el mantenedor ni que tenga una licencia abierta.
 
-Consulta también las [fuentes y atribuciones](./FUENTES_Y_ATRIBUCIONES.md).
+## Calidad, verificación y transparencia
 
-## Autor
+- Los archivos Python ubicados en el área correspondiente cuentan con una comprobación automática de sintaxis mediante GitHub Actions.
+- Esta comprobación analiza la sintaxis; **no ejecuta los programas ni garantiza que su lógica o sus resultados sean correctos**.
+- Los materiales PSeInt, Flowgorithm y DFD deben validarse en sus aplicaciones correspondientes.
+- La revisión de los materiales es progresiva. No se afirma que todos los archivos estén completamente auditados o probados.
+- Las observaciones y correcciones conocidas se documentan en el [informe de auditoría inicial](./AUDITORIA_INICIAL.md).
 
-Proyecto mantenido por [kevinSalazarDev](https://github.com/kevinSalazarDev). Se desarrolla de manera independiente y evoluciona junto con el proceso de aprendizaje de su creador y las aportaciones de la comunidad.
+## Principios del proyecto
+
+- **Acceso:** priorizar recursos gratuitos y de acceso legítimo.
+- **Diversidad:** permitir la incorporación de distintas materias y áreas.
+- **Organización:** estructurar los contenidos para que sean fáciles de encontrar y recorrer.
+- **Aprendizaje:** acompañar los recursos con ejercicios, ejemplos y documentación cuando sea posible.
+- **Atribución:** reconocer a autores, instituciones y fuentes originales.
+- **Transparencia:** indicar qué materiales se han revisado y qué comprobaciones se han realizado.
+- **Conservación:** no eliminar ni reemplazar materiales dudosos sin revisar antes su contenido y procedencia.
+- **Mejora continua:** actualizar la biblioteca conforme crezca y se detecten oportunidades de mejora.
+
+## Contribuciones y fuentes
+
+Las sugerencias, correcciones y aportaciones son bienvenidas. Antes de proponer cambios, revisa:
+
+- [Cómo contribuir](./CONTRIBUTING.md).
+- [Fuentes, autoría y atribuciones](./FUENTES_Y_ATRIBUCIONES.md).
+
+Toda aportación debe respetar los derechos de autor, las licencias y las condiciones de distribución de los materiales.
+
+## Mantenimiento
+
+Biblioteca mantenida por [kevinSalazar-STEM](https://github.com/kevinSalazar-STEM). Es un proyecto personal, abierto a mejoras y ampliaciones, que evoluciona junto con el proceso de aprendizaje de su creador y las contribuciones de otras personas.
